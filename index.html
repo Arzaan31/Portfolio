@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arzaan Mogal | Data Scientist, Perth</title>
+<meta name="description" content="Arzaan Mogal is a data scientist (Master of Predictive Analytics, Curtin University) building forecasting and machine learning models on real-world data. Based in Perth, open to relocation.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b1524;--navy2:#13243a;--ivory:#f6f3ec;--paper:#fffdf8;--ink:#0b1524;--muted:#5b6572;--line:#ddd6c7;--cu:#c8642b;--cu2:#e58a4f;--chip:#ece6d8;
+--sans:"Inter",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--serif:"Instrument Serif",Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-.01em}
+.eyebrow{font:600 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--cu)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--cu2);outline-offset:3px}
+#prog{position:fixed;left:0;top:0;height:3px;width:100%;background:var(--cu);transform:scaleX(0);transform-origin:left;z-index:50}
+/* nav */
+.nav{position:fixed;inset:0 0 auto 0;z-index:40;transition:background .3s,box-shadow .3s;color:#fff}
+.nav.s{background:rgba(11,21,36,.92);backdrop-filter:blur(8px);box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font:400 23px var(--serif);text-decoration:none}
+.nav nav{display:flex;gap:28px;align-items:center;font-size:14px}
+.nav nav a{text-decoration:none;opacity:.78;transition:opacity .2s}.nav nav a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:600 14px/1 var(--sans);text-decoration:none;cursor:pointer;transition:background .25s,color .25s,transform .25s,border-color .25s}
+.btn:hover{transform:translateY(-2px);background:#fff;color:var(--navy)}
+.btn.cu{background:var(--cu);border-color:var(--cu);color:#fff}.btn.cu:hover{background:var(--cu2);border-color:var(--cu2);color:#fff}
+.btn.dk{border-color:var(--navy);color:var(--navy)}.btn.dk:hover{background:var(--navy);color:#fff}
+.nav .btn{padding:9px 18px}
+/* hero */
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden;padding:150px 0 70px}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,21,36,.92) 0%,rgba(11,21,36,.55) 48%,rgba(11,21,36,0) 80%);pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(58px,9vw,118px);line-height:.92;margin:22px 0 24px}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.hero h1 .w span{display:inline-block;transform:translateY(110%);animation:up 1s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 .w:nth-child(2) span{animation-delay:.12s;font-style:italic;color:var(--cu2)}
+@keyframes up{to{transform:none}}
+.fade{opacity:0;transform:translateY(16px);animation:fin .9s ease forwards}
+@keyframes fin{to{opacity:1;transform:none}}
+.lead{font-size:clamp(18px,2vw,22px);line-height:1.55;max-width:31em;color:#d6dde8;margin:0 0 28px}
+.lead b{color:#fff;font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.badge{font-size:13px;padding:8px 14px;border:1px solid rgba(255,255,255,.2);border-radius:99px;color:#d6dde8;background:rgba(255,255,255,.04)}
+.badge b{color:var(--cu2);font-weight:600}
+.portrait{position:relative;justify-self:end;width:min(340px,100%)}
+.portrait svg{position:absolute;left:50%;top:50%;width:122%;height:auto;transform:translate(-50%,-50%);overflow:visible;pointer-events:none}
+.ring1{fill:none;stroke:var(--cu2);stroke-width:1.2;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.2s .4s ease forwards}
+.ring2{fill:none;stroke:rgba(255,255,255,.28);stroke-width:1;stroke-dasharray:2 7;transform-origin:center;animation:spin 60s linear infinite}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes spin{to{transform:rotate(360deg)}}
+.portrait .ph{position:relative;border-radius:50%;overflow:hidden;aspect-ratio:1;border:6px solid var(--navy2);box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 22%;will-change:transform}
+/* ticker */
+.tick{background:var(--navy2);color:#aeb9c9;border-top:1px solid rgba(255,255,255,.08);overflow:hidden;white-space:nowrap}
+.tick div{display:inline-block;padding:14px 0;animation:marq 38s linear infinite;font:500 12.5px var(--sans);letter-spacing:.18em;text-transform:uppercase}
+.tick span{margin:0 26px}.tick span::after{content:"•";margin-left:52px;color:var(--cu)}
+@keyframes marq{to{transform:translateX(-50%)}}
+/* stats */
+.stats{background:var(--paper);border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:34px 24px 34px 0}.stat+.stat{padding-left:26px;border-left:1px solid var(--line)}
+.stat b{display:block;font:400 clamp(40px,5vw,60px)/1 var(--serif);color:var(--navy)}.stat b em{font-style:normal;color:var(--cu)}
+.stat>span{font-size:13.5px;color:var(--muted)}
+/* sections */
+section{padding:92px 0 0}
+.shead{display:grid;grid-template-columns:200px 1fr;gap:40px;margin-bottom:36px}
+.shead h2{font-size:clamp(36px,4.6vw,56px);line-height:1.03}
+.shead h2 i{color:var(--cu)}
+.two{display:grid;grid-template-columns:200px 1fr;gap:40px}
+.profile p{font-size:19px;margin:0 0 16px;max-width:40em}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:22px 40px;margin-top:32px}
+.skills h4{margin:0 0 9px;font:600 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{padding:5px 13px;border-radius:99px;background:var(--chip);font-size:13.5px;font-weight:500;transition:background .2s,color .2s}
+.tag:hover{background:var(--navy);color:#fff}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.feature{padding:clamp(24px,4vw,46px);display:grid;grid-template-columns:1.1fr .9fr;gap:46px}
+.feature h3{font-size:clamp(30px,3.6vw,44px);line-height:1.06;margin:12px 0 12px}
+.meta{font-size:13.5px;color:var(--muted);margin:0 0 16px}
+.feature ul{padding-left:18px;margin:14px 0}.feature li{margin:8px 0}
+.res{align-self:start;background:var(--navy);color:#fff;border-radius:10px;padding:28px}
+.res h4{margin:0 0 16px;font:600 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#9fb0c6}
+.bar{margin:16px 0}.bar .l{display:flex;justify-content:space-between;font-size:14px;font-weight:500;margin-bottom:7px}
+.bar .t{height:10px;border-radius:10px;background:rgba(255,255,255,.1);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:#6f8199;border-radius:10px;transition:width 1.4s cubic-bezier(.2,.8,.2,1) .2s}
+.bar.hi i{background:linear-gradient(90deg,var(--cu),var(--cu2))}
+.res.in .bar i{width:var(--w)}
+.big{display:flex;gap:30px;margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14)}
+.big b{display:block;font:400 42px/1 var(--serif);color:var(--cu2)}.big span{font-size:12.5px;color:#9fb0c6}
+.honest{margin:20px 0 0;font-size:14px;color:#d6dde8;padding-left:14px;border-left:3px solid var(--cu)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:22px}
+.pcard{position:relative;padding:28px;overflow:hidden;transition:transform .35s,box-shadow .35s}
+.pcard::before{content:"";position:absolute;left:0;top:0;height:3px;width:100%;background:var(--cu);transform:scaleX(0);transform-origin:left;transition:transform .5s}
+.pcard:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(11,21,36,.12)}.pcard:hover::before{transform:scaleX(1)}
+.pcard h3{font-size:28px;line-height:1.1;margin:12px 0 10px}.pcard p{font-size:15px;color:var(--muted);margin:0 0 14px}
+/* timeline */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.cols h3{font-size:30px;margin-bottom:8px}
+.tl{position:relative;padding-left:26px}
+.tl::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:1.5px;background:var(--line)}
+.tl::after{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:1.5px;background:var(--cu);transform:scaleY(var(--p,0));transform-origin:top}
+.it{position:relative;padding:15px 0}
+.it::before{content:"";position:absolute;left:-26px;top:23px;width:11px;height:11px;border-radius:50%;background:var(--ivory);border:1.5px solid var(--line);transition:background .4s,border-color .4s}
+.it.in::before{background:var(--cu);border-color:var(--cu)}
+.it h4{margin:0;font:600 15.5px/1.35 var(--sans)}.it p{margin:2px 0 0;font-size:14px;color:var(--muted)}
+/* contact */
+.contact{margin-top:100px;background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;border:1px solid rgba(229,138,79,.35);box-shadow:0 0 0 60px rgba(229,138,79,.05),0 0 0 120px rgba(229,138,79,.03)}
+.contact .wrap{position:relative;padding-block:84px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.contact h2{font-size:clamp(46px,7vw,86px);line-height:.98}.contact h2 i{color:var(--cu2)}
+.contact p{max-width:29em;color:#c3cddb}
+#status{display:block;min-height:1.5em;margin-top:14px;font-size:14px;color:#c3cddb}
+.recog{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rcard{padding:26px;border-top:3px solid var(--cu);border-radius:4px 4px 12px 12px;transition:transform .35s,box-shadow .35s}
+.rcard:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(11,21,36,.1)}
+.rcard h3{font-size:25px;line-height:1.12;margin:10px 0 8px}.rcard p{font-size:14.5px;color:var(--muted);margin:0}
+.rcard .yr{font:600 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--cu)}
+.also{margin-top:46px}.also h3{font-size:30px;margin-bottom:16px}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.mini div{padding:20px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+.mini h4{margin:0 0 6px;font:600 15.5px/1.3 var(--sans)}.mini p{margin:0;font-size:14px;color:var(--muted)}
+.extra{margin-top:56px;display:grid;grid-template-columns:2fr 1fr;gap:48px}
+.extra h3{font-size:30px;margin-bottom:14px}
+footer{padding:26px 0;font-size:13px;color:var(--muted);text-align:center}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}.reveal.in{opacity:1;transform:none}
+@media (max-width:900px){.recog,.mini,.extra{grid-template-columns:1fr}.hero .wrap,.feature,.cols,.contact .wrap{grid-template-columns:1fr}
+ .hero{padding-top:110px}.portrait{justify-self:start;width:min(230px,66%);order:-1}.hero::after{background:linear-gradient(180deg,rgba(11,21,36,.4),rgba(11,21,36,.9))}
+ .stats .wrap{grid-template-columns:1fr 1fr}.stat:nth-child(3){padding-left:0;border-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}
+ .shead,.two{grid-template-columns:1fr;gap:10px}.grid,.skills{grid-template-columns:1fr}.nav nav a:not(.btn){display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hero h1 .w span,.fade,.reveal{opacity:1;transform:none}.ring1{stroke-dashoffset:0}.bar i{width:var(--w)}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="prog" aria-hidden="true"></div>
+<header class="nav" id="nav"><div class="wrap">
+  <a class="brand" href="#top">Arzaan Mogal</a>
+  <nav aria-label="Main"><a href="#profile">Profile</a><a href="#projects">Projects</a><a href="#recognition">Leadership</a><a href="#experience">Experience</a><a class="btn cu" href="#contact">Contact</a></nav>
+</div></header>
+<main id="top">
+<div class="hero" id="hero">
+  <canvas id="cv" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow fade" style="animation-delay:.1s">Data Scientist · Perth, Western Australia</div>
+      <h1 aria-label="Arzaan Mogal"><span class="w"><span>Arzaan</span></span> <span class="w"><span>Mogal</span></span></h1>
+      <p class="lead fade" style="animation-delay:.5s">I build forecasting and machine learning models that <b>hold up on real, messy data</b>, and I report honestly where they fall short.</p>
+      <div class="cta fade" style="animation-delay:.65s">
+        <a class="btn cu" href="#contact">Get in touch</a>
+        <a class="btn" href="Arzaan_Mogal_Resume.pdf" download>Download resume</a>
+      </div>
+      <div class="badges fade" style="animation-delay:.8s">
+        <span class="badge"><b>Master's 2026</b> · Curtin University</span>
+        <span class="badge"><b>National winner</b> · Smart India Hackathon 2019</span>
+        <span class="badge"><b>Elected</b> · Postgraduate Councillor, Curtin Guild</span>
+        <span class="badge">Open to relocate</span>
+      </div>
+    </div>
+    <div class="portrait fade" style="animation-delay:.3s">
+      <svg viewBox="0 0 400 400" aria-hidden="true"><circle class="ring1" pathLength="1" cx="200" cy="200" r="196"/><circle class="ring2" cx="200" cy="200" r="178"/></svg>
+      <div class="ph"><img id="pimg" src="profile.jpg" alt="Portrait of Arzaan Mogal" width="800" height="1000"></div>
+    </div>
+  </div>
+</div>
+<div class="tick" aria-hidden="true"><div>
+  <span>Python</span><span>SQL</span><span>Time-series forecasting</span><span>LightGBM</span><span>XGBoost</span><span>PyTorch</span><span>scikit-learn</span><span>Tableau</span><span>Power BI</span><span>MySQL</span><span>R</span>
+  <span>Python</span><span>SQL</span><span>Time-series forecasting</span><span>LightGBM</span><span>XGBoost</span><span>PyTorch</span><span>scikit-learn</span><span>Tableau</span><span>Power BI</span><span>MySQL</span><span>R</span>
+</div></div>
+<div class="stats"><div class="wrap">
+  <div class="stat"><b><span data-count="2.46" data-dec="2">0</span><em>M</em></b><span>satellite fire detections in my capstone</span></div>
+  <div class="stat"><b data-count="57">0</b><span>engineered features, leakage-safe</span></div>
+  <div class="stat"><b data-count="43939" data-sep="1">0</b><span>records in my tourism database</span></div>
+  <div class="stat"><b data-count="98" data-suf="%">0</b><span>fewer rows scanned after indexing</span></div>
+</div></div>
+
+<div class="wrap">
+<section id="profile">
+  <div class="two reveal">
+    <div class="eyebrow">Profile</div>
+    <div class="profile">
+      <p>I finished my Master of Predictive Analytics at Curtin University in December 2026, on top of a Bachelor of Engineering in Information Technology. My work centres on time-series forecasting, supervised learning, relational database design and clear reporting for non-technical audiences, backed by five-plus years of professional experience in business development, education and IT.</p>
+      <p>Before moving into data I worked in business development, education and IT operations in India and Australia, so I'm used to explaining technical work to people who don't read code.</p>
+      <div class="skills">
+        <div><h4>Languages &amp; data</h4><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">R</span><span class="tag">MySQL</span><span class="tag">SQLite</span><span class="tag">JavaScript</span><span class="tag">HTML / CSS</span></div></div>
+        <div><h4>Machine learning</h4><div class="tags"><span class="tag">scikit-learn</span><span class="tag">LightGBM</span><span class="tag">XGBoost</span><span class="tag">PyTorch</span><span class="tag">Time-series forecasting</span><span class="tag">Feature engineering</span><span class="tag">SMOTE</span><span class="tag">Model evaluation</span></div></div>
+        <div><h4>Analytics &amp; BI</h4><div class="tags"><span class="tag">Tableau</span><span class="tag">Power BI</span><span class="tag">Dashboards</span><span class="tag">Data storytelling</span><span class="tag">Excel</span></div></div>
+        <div><h4>Practice</h4><div class="tags"><span class="tag">Leakage-safe validation</span><span class="tag">Ablation studies</span><span class="tag">Databricks</span><span class="tag">Git &amp; GitHub</span><span class="tag">Jupyter</span><span class="tag">LaTeX</span><span class="tag">NIST SP 800-30 risk assessment</span><span class="tag">Stakeholder communication</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="shead reveal"><div class="eyebrow">Selected work</div><h2>Projects with <i>measurable</i> results</h2></div>
+  <article class="card feature reveal">
+    <div>
+      <div class="eyebrow">Capstone · Forecasting</div>
+      <h3>Hourly wildfire-smoke forecasting across New South Wales</h3>
+      <p class="meta">Curtin University group project · I led the spatiotemporal forecasting · supervised by Dr Sam Wiwatanapataphee</p>
+      <p>Predicting PM2.5 at 6, 12, 24 and 48 hours ahead for six NSW stations (2016–2025), combining weather, neighbouring stations and 2.46 million satellite fire detections in a leakage-safe pipeline with 57 engineered features.</p>
+      <ul>
+        <li>Benchmarked persistence, climatology, Ridge, LightGBM, XGBoost, GRU, LSTM and TCN on chronological train, validation and test splits.</li>
+        <li>Validated with ablation, leave-one-station-out and event-held-out tests; recent PM2.5 history was the strongest signal.</li>
+        <li>Audited the fire data and found 20.3% of Black Summer station-hours had no fire records.</li>
+      </ul>
+      <p style="margin:18px 0 0"><a href="https://github.com/Arzaan31/wildfire-smoke-prediction-Australia" target="_blank" rel="noopener"><b>View code on GitHub →</b></a></p>
+    </div>
+    <div class="res" id="res" aria-label="Project results">
+      <h4>6-hour error (MAE, µg/m³), lower is better</h4>
+      <div class="bar"><div class="l"><span>Persistence baseline</span><span>4.95</span></div><div class="t"><i style="--w:100%"></i></div></div>
+      <div class="bar hi"><div class="l"><span>Best model (LightGBM)</span><span>3.54</span></div><div class="t"><i style="--w:71.5%"></i></div></div>
+      <div class="big"><div><b>0.29</b><span>skill vs persistence, 6 h</span></div><div><b>0.24</b><span>skill, 48 h</span></div></div>
+      <p class="honest"><b>Where it fell short:</b> on the extreme Black Summer peaks (up to 513 µg/m³ against a training maximum of 335) the model under-predicted, and I documented that limit rather than hiding it.</p>
+    </div>
+  </article>
+  <div class="grid">
+    <article class="card pcard reveal"><div class="eyebrow">Database engineering</div><h3>Tourism analytics database</h3><p>A normalised (3NF) MySQL database built from three UN Tourism datasets: 43,939 records, 215 countries, 1995–2024. 7 tables, 10 analytical queries, 3 stored procedures and 5 triggers, with a Python application using commit and rollback.</p><p><b>An index cut rows scanned by about 98%</b> (9,372 to 174), and 11 integrity constraints were tested.</p><div class="tags"><span class="tag">MySQL 8.0</span><span class="tag">SQL</span><span class="tag">Python</span></div></article>
+    <article class="card pcard reveal" style="--d:.1s"><div class="eyebrow">Business intelligence</div><h3>ESG &amp; sustainable finance</h3><p>A three-part Tableau story on 15 years (2009–2024) of ASX and NZX ESG data covering the market landscape, governance drivers and financial correlations, with what-if dashboards for investment decisions.</p><div class="tags"><span class="tag">Tableau</span></div></article>
+    <article class="card pcard reveal"><div class="eyebrow">Machine learning</div><h3>Classification system</h3><p>An end-to-end pipeline comparing KNN, Naïve Bayes, Decision Tree, Random Forest and Gradient Boosting, with SMOTE for class imbalance, feature engineering, missing-value treatment and cross-validated precision, recall and F1.</p><div class="tags"><span class="tag">scikit-learn</span><span class="tag">SMOTE</span></div></article>
+    <article class="card pcard reveal" style="--d:.1s"><div class="eyebrow">Forecasting</div><h3>Renewable energy generation</h3><p>Twenty years (2005–2025) of Australian solar, wind and hydro generation modelled with forecasting methods and evaluated on quantified accuracy.</p><div class="tags"><span class="tag">pandas</span><span class="tag">Time series</span></div></article>
+  </div>
+  <div class="also reveal"><h3>Also built</h3>
+    <div class="mini">
+      <div><h4>Route optimisation</h4><p>BFS, DFS and shortest-path graph algorithms in Python applied to a logistics delivery problem.</p></div>
+      <div><h4>Petrol price analytics</h4><p>Trend and pattern analysis with an interactive dashboard in Microsoft Excel.</p></div>
+      <div><h4>Cybersecurity risk assessment</h4><p>Structured threat and vulnerability analysis following the NIST SP 800-30 framework.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="recognition">
+  <div class="shead reveal"><div class="eyebrow">Recognition &amp; leadership</div><h2>Trusted to <i>represent</i> and to lead</h2></div>
+  <div class="recog">
+    <article class="card rcard reveal"><span class="yr">2019 · National level</span><h3>Smart India Hackathon, national winner</h3><p>Winning solution for a Ministry of Statistics and Programme Implementation challenge. I led the data analysis, insight generation and team problem-solving.</p></article>
+    <article class="card rcard reveal" style="--d:.1s"><span class="yr">Sep 2025 – Sep 2026</span><h3>Elected Postgraduate Councillor</h3><p>Curtin Student Guild. Elected to represent postgraduate students and advocate on welfare, academic policy and the postgraduate experience.</p></article>
+    <article class="card rcard reveal" style="--d:.2s"><span class="yr">Jul 2024 – present</span><h3>International Student Committee</h3><p>Curtin Student Guild. Supporting international student transition, engagement and cross-cultural community building.</p></article>
+    <article class="card rcard reveal"><span class="yr">Virtual experience</span><h3>Deloitte Data Analytics Simulation</h3><p>Completed Deloitte Australia's program on Forage, working through simulated client analytics tasks.</p></article>
+    <article class="card rcard reveal" style="--d:.1s"><span class="yr">Industry program</span><h3>Study Australia Industry Experience</h3><p>A consulting project analysing grant and funding opportunities for an education startup, via Practera, Study Australia and ATIC.</p></article>
+    <article class="card rcard reveal" style="--d:.2s"><span class="yr">2016 – 2019</span><h3>Volunteering</h3><p>TEDx Marwadi University student volunteer (2019) and National Service Scheme member (2016–2019).</p></article>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="shead reveal"><div class="eyebrow">Background</div><h2>Experience &amp; <i>education</i></h2></div>
+  <div class="cols">
+    <div><h3 class="reveal">Education</h3><div class="tl">
+      <div class="it"><h4>Master of Predictive Analytics (Data Science)</h4><p>Curtin University, Perth · Jul 2024 – Dec 2026</p></div>
+      <div class="it"><h4>Bachelor of Engineering, Information Technology</h4><p>Marwadi Education Foundation Group of Institutions, India · 2016 – 2020 · CGPA 7.77</p></div>
+                </div></div>
+    <div><h3 class="reveal">Work experience</h3><div class="tl">
+      <div class="it"><h4>Team Member, Woolworths</h4><p>Perth · Dec 2025 – present</p></div>
+      <div class="it"><h4>Technology Tutor, Code Camp</h4><p>Perth · Sep 2024 – present</p></div>
+      <div class="it"><h4>Mathematics Tutor, Ezy Math Tutoring</h4><p>Perth · Aug 2024 – present</p></div>
+      <div class="it"><h4>Sales &amp; Business Development, Red and White Multimedia</h4><p>India · Aug 2023 – Jun 2024</p></div>
+      <div class="it"><h4>Business Development Associate, BYJU'S</h4><p>India · Dec 2021 – Feb 2023</p></div>
+      <div class="it"><h4>Computer Operator, Regail Computers</h4><p>India · Aug 2020 – Oct 2021</p></div>
+      <div class="it"><h4>Intern, Soft Wisdom Technologies</h4><p>India · Website development, IT support and data management (during my degree)</p></div>
+    </div></div>
+  </div>
+  <div class="extra reveal">
+    <div><h3>Certifications</h3><div class="tags">
+      <span class="tag">Databricks Accreditation (Dec 2026)</span><span class="tag">CCNA Cybersecurity Operations (Cisco)</span><span class="tag">Cisco Cybersecurity Essentials</span><span class="tag">Cybersecurity Essentials Learn-A-Thon</span><span class="tag">Google Ads Search</span><span class="tag">Microsoft Virtual Academy: C# Fundamentals</span><span class="tag">Advanced Android Development</span><span class="tag">Data Science Foundations (Great Learning)</span></div></div>
+    <div><h3>Languages</h3><div class="tags"><span class="tag">English (fluent)</span><span class="tag">Hindi (fluent)</span><span class="tag">Gujarati (fluent)</span></div></div>
+  </div>
+</section>
+</div>
+
+<section id="contact" class="contact"><div class="wrap">
+  <div class="reveal">
+    <div class="eyebrow">Open to data, ML and analytics roles</div>
+    <h2 style="margin:18px 0 20px">Let's <i>talk.</i></h2>
+    <p>If you're hiring, I'd welcome a conversation. Open a new email, or copy my address to write from your own client.</p>
+  </div>
+  <div class="reveal" style="--d:.15s">
+    <div class="cta">
+      <button class="btn cu" id="mailBtn" type="button">Email me</button>
+      <button class="btn" id="copyBtn" type="button">Copy email address</button>
+      <a class="btn" href="Arzaan_Mogal_Resume.pdf" download>Resume (PDF)</a>
+      <a class="btn" href="https://www.linkedin.com/in/arzaan-mogal" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/Arzaan31" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <span id="status" role="status" aria-live="polite"></span>
+  </div>
+</div></section>
+</main>
+<footer>© <span id="yr"></span> Arzaan Mogal · Perth, Western Australia</footer>
+<script>
+(function(){"use strict";
+var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
+var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+$("#yr").textContent=new Date().getFullYear();
+/* email assembled only on click */
+var enc="YXJ6YWFuLmFtMzFAZ21haWwuY29t";
+function addr(){try{return atob(enc)}catch(e){return ""}}
+var st=$("#status");
+$("#mailBtn").addEventListener("click",function(){window.location.href="mailto:"+addr()+"?subject="+encodeURIComponent("Opportunity for Arzaan Mogal");st.textContent="Opening your email app. If nothing happens, use the copy button."});
+$("#copyBtn").addEventListener("click",function(){var a=addr();
+  function ok(){st.textContent="Email address copied to your clipboard."}
+  function fb(){var t=document.createElement("textarea");t.value=a;t.style.cssText="position:fixed;opacity:0";document.body.appendChild(t);t.select();var r=false;try{r=document.execCommand("copy")}catch(e){}document.body.removeChild(t);r?ok():st.textContent="Copy failed. Please use the Email me button."}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(a).then(ok,fb)}else fb()});
+/* reveal, counters, bars, timeline dots */
+function count(el){var n=parseFloat(el.dataset.count),d=+el.dataset.dec||0,sep=el.dataset.sep,suf=el.dataset.suf||"";
+  function fmt(v){var s=v.toFixed(d);if(sep)s=Math.round(v).toLocaleString("en-US");return s+suf}
+  if(reduce){el.textContent=fmt(n);return}
+  var t0=null;function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/1500,1);el.textContent=fmt(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+var targets=$$(".reveal,.res,.it,[data-count]");
+if("IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;
+    if(t.hasAttribute("data-count"))count(t);else{t.classList.add("in")}io.unobserve(t)})},{threshold:.15});
+  targets.forEach(function(t,i){if(t.classList.contains("it"))t.style.transitionDelay="";io.observe(t)});
+}else{targets.forEach(function(t){t.hasAttribute("data-count")?count(t):t.classList.add("in")})}
+/* scroll: progress, nav, parallax, timeline line */
+var nav=$("#nav"),prog=$("#prog"),pimg=$("#pimg"),tls=$$(".tl"),tick=false;
+function onScroll(){var y=window.scrollY,h=document.documentElement.scrollHeight-innerHeight;
+  prog.style.transform="scaleX("+(h>0?y/h:0)+")";nav.classList.toggle("s",y>40);
+  if(!reduce&&y<900)pimg.style.transform="translateY("+(y*.06)+"px) scale(1.04)";
+  tls.forEach(function(t){var r=t.getBoundingClientRect(),p=(innerHeight*.75-r.top)/r.height;t.style.setProperty("--p",Math.max(0,Math.min(1,p)))});tick=false}
+window.addEventListener("scroll",function(){if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
+/* hero canvas: a noisy history, then a forecast fan drawing out */
+var cv=$("#cv"),cx=cv.getContext("2d"),W,H,dpr=Math.min(devicePixelRatio||1,2);
+var seed=7;function rnd(){seed=(seed*16807)%2147483647;return seed/2147483647}
+var N=150,hist=[],i;for(i=0;i<N;i++){hist.push(Math.sin(i/9)*.5+Math.sin(i/3.7)*.28+(rnd()-.5)*.55+i/N*.4)}
+var K=11,ph=[];for(i=0;i<K;i++)ph.push({a:rnd()*6.28,s:.4+rnd()*.5,k:(rnd()-.5)*2.2,w:3+rnd()*4});
+function size(){W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0)}
+var t0=null;
+function frame(ts){if(!t0)t0=ts;var t=(ts-t0)/1000,draw=reduce?1:Math.min(t/3.2,1);
+  draw=1-Math.pow(1-draw,3);
+  cx.clearRect(0,0,W,H);
+  var nowX=W*.62,x0=W*.04,mid=H*.55,amp=H*.2,cut=Math.floor(N*draw);
+  function Y(v){return mid-v*amp}
+  cx.lineWidth=1.3;cx.strokeStyle="rgba(190,206,228,.55)";cx.beginPath();
+  for(i=0;i<cut;i++){var x=x0+(nowX-x0)*i/(N-1),y=Y(hist[i]);i?cx.lineTo(x,y):cx.moveTo(x,y)}cx.stroke();
+  if(draw>=1||reduce){
+    var f=reduce?1:Math.min((t-3.2)/2.2,1);f=f<0?0:1-Math.pow(1-f,3);
+    var last=hist[N-1],steps=70,lo=[],hi=[],j;
+    for(j=0;j<=steps;j++){lo.push(1e9);hi.push(-1e9)}
+    for(var p=0;p<K;p++){var q=ph[p];cx.beginPath();
+      for(j=0;j<=steps*f;j++){var u=j/steps,x2=nowX+(W-nowX)*u,
+        v=last+q.k*u*.5+Math.sin(u*q.w+q.a+(reduce?0:t*q.s*.6))*.16*u*2.2+u*.1,y2=Y(v);
+        if(y2<lo[j])lo[j]=y2;if(y2>hi[j])hi[j]=y2;j?cx.lineTo(x2,y2):cx.moveTo(x2,y2)}
+      cx.strokeStyle="rgba(229,138,79,"+(.28+.5*(p%3)/2)+")";cx.lineWidth=1.2;cx.stroke()}
+    cx.beginPath();for(j=0;j<=steps*f;j++){var xx=nowX+(W-nowX)*j/steps;j?cx.lineTo(xx,lo[j]):cx.moveTo(xx,lo[j])}
+    for(j=Math.floor(steps*f);j>=0;j--){cx.lineTo(nowX+(W-nowX)*j/steps,hi[j])}
+    cx.closePath();cx.fillStyle="rgba(229,138,79,.09)";cx.fill();
+    cx.setLineDash([4,6]);cx.strokeStyle="rgba(255,255,255,.22)";cx.lineWidth=1;cx.beginPath();cx.moveTo(nowX,H*.14);cx.lineTo(nowX,H*.92);cx.stroke();cx.setLineDash([]);
+    cx.fillStyle="rgba(255,255,255,.45)";cx.font="500 11px Inter,Arial,sans-serif";cx.fillText("NOW",nowX+8,H*.14+12);
+  }
+  if(!reduce)requestAnimationFrame(frame)}
+size();window.addEventListener("resize",function(){size();if(reduce)frame(0)});
+if(reduce)frame(0);else requestAnimationFrame(frame);
+document.addEventListener("visibilitychange",function(){if(!document.hidden&&!reduce){t0=null;requestAnimationFrame(frame)}});
+})();
+</script>
+</body>
+</html>
